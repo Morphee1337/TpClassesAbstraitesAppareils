@@ -1,0 +1,1 @@
+On peut stocker des Ordinateur et des Smartphone dans une liste de type Appareil parce qu'ils héritent tous les deux de la classe Appareil. Le polymorphisme permet de traiter différentes classes dérivées comme des objets de la classe de base.

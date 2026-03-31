@@ -1,0 +1,1 @@
+Un dictionnaire permet de retrouver rapidement un objet à partir d'une clé unique. Il est utile dans un programme pour stocker et rechercher des valeurs efficacement.

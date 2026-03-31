@@ -1,0 +1,1 @@
+Si Smartphone ne redéfinit pas AfficherType(), la version définie dans la classe de base Appareil sera utilisée. C'est la méthode virtuelle héritée qui s'exécute.

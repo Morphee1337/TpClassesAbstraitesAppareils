@@ -1,0 +1,1 @@
+Le try...catch est utile pour gérer les erreurs lors de la recherche d'un appareil avec une clé qui n'existe pas. Cela évite que le programme plante et permet d'afficher un message compréhensible.

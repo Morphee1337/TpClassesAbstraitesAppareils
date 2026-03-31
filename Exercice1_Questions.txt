@@ -1,0 +1,5 @@
+1. La classe Appareil est abstraite parce qu'elle sert de modèle général et ne doit pas être instanciée directement. Elle définit des comportements communs et des méthodes abstraites que les classes concrètes doivent implémenter.
+
+2. Non, on ne peut pas écrire Appareil a = new Appareil(...); car une classe abstraite ne peut pas être instanciée.
+
+3. Une méthode virtual fournit une implémentation par défaut dans la classe de base et peut être redéfinie dans une classe dérivée. Une méthode abstract n'a pas d'implémentation dans la classe de base et doit obligatoirement être implémentée dans les classes dérivées.

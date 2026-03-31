@@ -1,0 +1,1 @@
+Le type de données C# qui permet de stocker une date est DateTime.

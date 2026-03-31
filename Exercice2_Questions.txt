@@ -1,0 +1,1 @@
+ToString() est utile parce qu'elle permet de renvoyer une représentation textuelle de l'objet. Cela facilite l'affichage et le débogage lorsqu'on utilise Console.WriteLine(objet) ou des collections d'objets.
